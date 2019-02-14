@@ -31,18 +31,31 @@ What are your results?
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
 # Directly from the Lab
-I.	Connect the Arduino to the computer and start the Arduino program on the computer. 
 
 II.	Open the blink program (Basics->Blink) and download it to the Arduino. What does this program do? What are the major sections of the computer program and what does each section do? More information on this program is available at http://arduino.cc/en/Tutorial/Blink. 
+- Turns LED on for one second and turns it off for one second. (220 ohm resistor)
+- Major sections: https://www.arduino.cc/en/Tutorial/Blink
 
 III.	Next open the sample program Analog Read Serial (Basics->AnalogReadSerial) and run it on the Arduino. Connect the hardware as described in the program or see the example page at http://arduino.cc/en/Tutorial/AnalogReadSerial for more detailed directions. Demonstrate this program operating properly.
+-10k ohm potentiometer
+-values from 0 to 1023
 
 IV.	Modify Analog Read Serial to display volts on the serial output instead of A/D counts.
+-Scaling function: divide by 1024.0 and multiply by 5. (Needed to change so we have decimals instead of integers). Declare a variable as a 'Float' instead of 'int'
 
 V.	Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
+-
 
 VI.	Open DigitalReadSerial (Basics->DigitalReadSerial). Set up the switch circuit as described in the program. Demonstrate the program operating correctly. Documentation is available at http://arduino.cc/en/Tutorial/DigitalReadSerial. 
+-10k ohm resistor
+-2 pin switch
+-changes to 1 when button pressed and back to 0 when unpressed.
 
 VII.	Modify DigitalReadSerial to control an LED. You can decide on the logic used. Is the LED only on when the button is held or does each button press toggle the LED between on and off.
+-220 ohm and 10k ohm resistor
+-LED is on while button is held, else it is off. 
 
 VIII.	Finally, open AnalogInOutSerial. Online documentation with schematics is available at http://arduino.cc/en/Tutorial/AnalogInOutSerial. Demonstrate this program’s operation.
+-10k ohm potentiometer
+-220 ohm resistor
+-1023 pot = brightest light
