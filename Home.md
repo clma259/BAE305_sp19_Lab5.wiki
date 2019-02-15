@@ -12,14 +12,31 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Assembly Procedures
 
+### Blink
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5718.JPG" align="center" height="250"  ></a>
+
+
+### Analog Read Serial 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5722.JPG" align="center" height="250"  ></a>
+
+
+### Modified Analog Read Serial With Two Potentiometers 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5725.JPG" align="center" height="250"  ></a>
+
+
+### Digital Read Serial 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5727.JPG" align="center" height="250"  ></a>
+
+
+### Modified Digital Read Serial With LED
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5729.JPG" align="center" height="250"  ></a>
+
+
+### Analog In Out Serial
+
 
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
@@ -47,7 +64,7 @@ IV.	Modify Analog Read Serial to display volts on the serial output instead of A
 -Scaling function: divide by 1024.0 and multiply by 5. (Needed to change so we have decimals instead of integers). Declare a variable as a 'Float' instead of 'int'
 
 V.	Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
--
+
 
 VI.	Open DigitalReadSerial (Basics->DigitalReadSerial). Set up the switch circuit as described in the program. Demonstrate the program operating correctly. Documentation is available at http://arduino.cc/en/Tutorial/DigitalReadSerial. 
 -10k ohm resistor
