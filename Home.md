@@ -8,11 +8,25 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
 * Wires
-* SparkFun RedBoard - Programmed with Arduino with computer cord
+* Breadboard
+* Yellow LED
+* 2 Pinned Button
+* 10k Ohm Potentiometer
+* 1k Ohm Potentiometer
+* 220 Ohm Resistor
+* 10k Ohm Resistor
+* SparkFun RedBoard - Programmed with Arduino & computer cord
 
 # Assembly Procedures
+For the following programs, we wired our arduino using the schematics given to us at https://www.arduino.cc/en/Tutorial, or by making slight modifications. 
 
 ### Blink
+1. Wire from AREF to pin 18a. 
+2. First LED leg in pin 18e. 
+3. Second LED leg in pin 22e.
+4. 220 Ohm Resistor from pin 22d to 25d.
+5. Wire from 25a to GND. 
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5718.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Blinkschem.PNG" align="center" height="250"  ></a>
@@ -21,6 +35,11 @@ SM. (2015, July 28). Blink. Retrieved from https://www.arduino.cc/en/Tutorial/Bl
 
 
 ### Analog Read Serial 
+1. 10k Ohm Potentiometer placed in pin 15h, 16g, and 17h.
+2. Wire from 5V to pin 15i.
+3. Wire from GND to pin 17i.
+4. Wire from A0 to pin 16i.
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5722.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/AnalogReadSerialschem.PNG" align="center" height="250"  ></a>
@@ -29,6 +48,16 @@ SM. (2015, July 28). Analog Read Serial. Retrieved from https://www.arduino.cc/e
 
 
 ### Modified Analog Read Serial With Two Potentiometers 
+1. 10k Ohm Potentiometer placed in pins 15h, 16g, and 17h.
+2. Wire from 5V to pin 6j.
+3. Wire from GND to pin 17i.
+4. Wire from A0 to pin 16i.
+5. Wire from pin 6i to 15i. 
+6. 1k Ohm Potentiometer placed in pins 20h, 21g, and 22h.
+7. Wire from pin 6h to 20i.
+8. Wire from A1 to pin 21i.
+9. Wire from GND to pin 22i.  
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5725.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/AnalogReadModifiedschem.png" align="center" height="250"  ></a>
