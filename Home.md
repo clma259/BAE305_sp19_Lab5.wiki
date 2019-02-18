@@ -61,7 +61,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 
-# Test Procedures
+# Test Procedures  (include pictures of code here)
 How did you test the system to get your results
 
 # Test Results
