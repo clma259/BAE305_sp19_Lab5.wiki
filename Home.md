@@ -20,11 +20,11 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 For the following programs, we wired our arduino using the schematics given to us at https://www.arduino.cc/en/Tutorial, or by making slight modifications. 
 
 ### Blink
-1. Wire from AREF to pin 18a. 
+1. Wire from GND to pin 18a. 
 2. First LED leg in pin 18e. 
 3. Second LED leg in pin 22e.
 4. 220 Ohm Resistor from pin 22d to 25d.
-5. Wire from 25a to GND. 
+5. Wire from 25a to D13. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5718.JPG" align="center" height="250"  ></a>
 
@@ -86,11 +86,11 @@ SM. (2015, July 29). Digital Read Serial. Retrieved from https://www.arduino.cc/
 5. Wire from 31e to D2.
 6. 10k Ohm Resistor placed in pins 31a and 37c.
 7. Wire from ground strip to pin 37b. 
-8. Wire from AREF to pin 12c. 
+8. Wire from GND to pin 12c. 
 9. First LED leg in pin 12e. 
 10. Second LED leg in pin 14e.
 11. 220 Ohm Resistor from pin 14d to 17d.
-12. Wire from 17c to GND. 
+12. Wire from 17c to D13. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5729.JPG" align="center" height="250"  ></a>
 
@@ -98,11 +98,11 @@ SM. (2015, July 29). Digital Read Serial. Retrieved from https://www.arduino.cc/
 
 
 ### Analog In Out Serial
-1. Wire from D9 to pin 18a. 
+1. Wire from GND to pin 18a. 
 2. First LED leg in pin 18e. 
 3. Second LED leg in pin 22e.
 4. 220 Ohm Resistor from pin 22d to 25d.
-5. Wire from 25a to GND. 
+5. Wire from 25a to D9. 
 6. 10k Ohm Potentiometer placed in pins 15h, 16g, and 17h.
 7. Wire from 5V to pin 6j.
 8. Wire from GND to pin 17i.
