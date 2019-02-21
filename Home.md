@@ -26,6 +26,8 @@ For the following programs, we wired our arduino using the schematics given to u
 4. 220 Ohm Resistor from pin 22d to 25d.
 5. Wire from 25a to D13. 
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.46.43%20PM.png" align="center" height="350"  ></a>
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5718.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Blinkschem.PNG" align="center" height="250"  ></a>
@@ -38,6 +40,10 @@ SM. (2015, July 28). Blink. Retrieved from https://www.arduino.cc/en/Tutorial/Bl
 2. Wire from 5V to pin 15i.
 3. Wire from GND to pin 17i.
 4. Wire from A0 to pin 16i.
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.43%20PM.png" align="center" height="350"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.54.32%20PM.png" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5722.JPG" align="center" height="250"  ></a>
 
@@ -57,6 +63,8 @@ SM. (2015, July 28). Analog Read Serial. Retrieved from https://www.arduino.cc/e
 8. Wire from A1 to pin 21i.
 9. Wire from GND to pin 22i.  
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.52.43%20PM.png" align="center" height="350"  ></a>
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5725.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/AnalogReadModifiedschem.png" align="center" height="250"  ></a>
@@ -70,6 +78,10 @@ SM. (2015, July 28). Analog Read Serial. Retrieved from https://www.arduino.cc/e
 5. Wire from 31e to D2.
 6. 10k Ohm Resistor placed in pins 31a and 37c.
 7. Wire from ground strip to pin 37b. 
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.28%20PM.png" align="center" height="350"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.06.57%20PM.png" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5727.JPG" align="center" height="250"  ></a>
 
@@ -92,6 +104,8 @@ SM. (2015, July 29). Digital Read Serial. Retrieved from https://www.arduino.cc/
 11. 220 Ohm Resistor from pin 14d to 17d.
 12. Wire from 17c to D13. 
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.41.59%20PM.png" align="center" height="350"  ></a>
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/IMG_5729.JPG" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/DigitalReadModifiedLEDschem.png" align="center" height="250"  ></a>
@@ -108,6 +122,10 @@ SM. (2015, July 29). Digital Read Serial. Retrieved from https://www.arduino.cc/
 8. Wire from GND to pin 17i.
 9. Wire from A0 to pin 16i.
 10. Wire from pin 6i to 15i. 
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.42.44%20PM.png" align="center" height="350"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.44.49%20PM.png" align="center" height="250"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/AnalogInOutSerialschem.PNG" align="center" height="250"  ></a>
 
@@ -126,32 +144,22 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures  
 
 ### Blink
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.46.43%20PM.png" align="center" height="350"  ></a>
 
 ### Analog Read Serial 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.43%20PM.png" align="center" height="350"  ></a>
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.54.32%20PM.png" align="center" height="250"  ></a>
 
 ### Modified Analog Read Serial With Two Potentiometers 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.52.43%20PM.png" align="center" height="350"  ></a>
 
 ### Digital Read Serial 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.28%20PM.png" align="center" height="350"  ></a>
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.06.57%20PM.png" align="center" height="250"  ></a>
-
 
 ### Modified Digital Read Serial With LED
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.41.59%20PM.png" align="center" height="350"  ></a>
 
 ### Analog In Out Serial
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.42.44%20PM.png" align="center" height="350"  ></a>
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.44.49%20PM.png" align="center" height="250"  ></a>
 
 
 How did you test the system to get your results
+
+
+
 
 # Test Results
 What are your results?
