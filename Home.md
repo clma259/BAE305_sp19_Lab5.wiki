@@ -127,17 +127,24 @@ List multimeters and other equipment used for testing and creating results.
 ### Analog Read Serial 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.43%20PM.png" align="center" height="250"  ></a>
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.54.32%20PM.png" align="center" height="250"  ></a>
+
 ### Modified Analog Read Serial With Two Potentiometers 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.52.43%20PM.png" align="center" height="250"  ></a>
 
 ### Digital Read Serial 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%202.55.28%20PM.png" align="center" height="250"  ></a>
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.06.57%20PM.png" align="center" height="250"  ></a>
+
+
 ### Modified Digital Read Serial With LED
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.41.59%20PM.png" align="center" height="250"  ></a>
 
 ### Analog In Out Serial
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.42.44%20PM.png" align="center" height="250"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab5/blob/master/Screen%20Shot%202019-02-14%20at%203.44.49%20PM.png" align="center" height="250"  ></a>
 
 
 How did you test the system to get your results
