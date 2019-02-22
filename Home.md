@@ -167,6 +167,7 @@ For the modified digital read series:
 Is the LED only on when the button is held or does each button press toggle the LED between on and off? The LED is on while the button is held, else it is off. 
 
 # Discussion
+Description of each program's operation and main sections of code:
 1. Blink: This program has a LED turn on for one second and then turn off for another second. There are two major parts to the code: the initialization and the loop function. The initialization creates pin connected to the LED as the output and the loop function controls when the LED turns on, waits for a second, turns off, and then waits a second. 
 
 2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. There are two major parts to this code as well: the initialization and the loop function. The initialization sets up the serial communication at 9600 bits of data per second. The loop function first reads the input value from the pin and then prints the value (values from 0 to 1023). 
