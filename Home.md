@@ -165,37 +165,34 @@ How did you test the system to get your results
 What are your results?
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-### Directly from the Lab
-Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does.Provide a short description of each example program’s operation. Include a schematic for any circuits built for the example programs.
-Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
-
-
-II.	Open the blink program (Basics->Blink) and download it to the Arduino. What does this program do? What are the major sections of the computer program and what does each section do? More information on this program is available at http://arduino.cc/en/Tutorial/Blink. 
+1. Blink: What does this program do? What are the major sections of the computer program and what does each section do?
 - Turns LED on for one second and turns it off for one second. (220 ohm resistor)
 - Major sections: https://www.arduino.cc/en/Tutorial/Blink
 
-III.	Next open the sample program Analog Read Serial (Basics->AnalogReadSerial) and run it on the Arduino. Connect the hardware as described in the program or see the example page at http://arduino.cc/en/Tutorial/AnalogReadSerial for more detailed directions. Demonstrate this program operating properly.
+2. Analog Read Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
 -10k ohm potentiometer
 -values from 0 to 1023
 
-IV.	Modify Analog Read Serial to display volts on the serial output instead of A/D counts.
+3. Modified Analog Read Serial:  Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
+to display volts on the serial output instead of A/D counts.
 -Scaling function: divide by 1024.0 and multiply by 5. (Needed to change so we have decimals instead of integers). Declare a variable as a 'Float' instead of 'int'
 
-V.	Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
+Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
 
 
-VI.	Open DigitalReadSerial (Basics->DigitalReadSerial). Set up the switch circuit as described in the program. Demonstrate the program operating correctly. Documentation is available at http://arduino.cc/en/Tutorial/DigitalReadSerial. 
+4. Digital Read Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
+Set up the switch circuit as described in the program. Demonstrate the program operating correctly. 
 -10k ohm resistor
 -2 pin switch
 -changes to 1 when button pressed and back to 0 when unpressed.
 
-VII.	Modify DigitalReadSerial to control an LED. You can decide on the logic used. Is the LED only on when the button is held or does each button press toggle the LED between on and off.
+5. Modified Digital Read Serial:  Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
+to control an LED. You can decide on the logic used. Is the LED only on when the button is held or does each button press toggle the LED between on and off.
 -220 ohm and 10k ohm resistor
 -LED is on while button is held, else it is off. 
 
-VIII.	Finally, open AnalogInOutSerial. Online documentation with schematics is available at http://arduino.cc/en/Tutorial/AnalogInOutSerial. Demonstrate this program’s operation.
+6. Analog In Out Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
+Demonstrate this program’s operation.
 -10k ohm potentiometer
 -220 ohm resistor
 -1023 pot = brightest light
