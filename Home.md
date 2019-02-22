@@ -135,7 +135,7 @@ SM. (2015, July 28). Analog In Out Serial. Retrieved from https://www.arduino.cc
 
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+Refer to equipment listed under Materials section as the testing procedures used all equipment listed above. 
 
 
 
@@ -143,27 +143,30 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures  
 
 ### Blink
+The purpose of the Blink code for Arduino is to make an LED light attached to the circuit produce light for a second and turn off again. In the Blink code, we needed to first tell the code to initialize the LED bulb as an output. Then we programmed the arduino to turn the LED on when the signal was high, and turn off when the signal was low. This causes our LED light to turn on and "blink" its light and turning off again. 
 
 ### Analog Read Serial 
+The purpose of the Analog read Serial was to understand how a potentiometer in a circuit changes the amount of voltage flowing through the circuit, which will then produce a different output voltage. In this code, it is important to adjust for the speed of the numbers displayed in the code output so as to be able to easily see changes in the output voltages when affected by the potentiometer. In this code, we made the serial numbers begin at a certain time the we coded a loop that kept reading the voltage values from the potentiometer continuously so as to notice oscillations. Our numbers alternated between 5 volts and 4.87 volts and were only read from one sensor value (A0). 
 
 ### Modified Analog Read Serial With Two Potentiometers 
+Int he code for the modified analog read serial, we used two potentiometers to be able to read the changes in voltage across two sensors - A0 and A1. The code is identical to the analog read serial code except we included included another float command to add A1 into the code. 
 
 ### Digital Read Serial 
+The purpose of the digital read serial code was to change the output values of our circuit oscillate between 1 and 0 when the button was pushed on the switch. We first had to initialize the switch as an input, much like we had to make the LED an output earlier. We then made a continuous loop that, when the button was pushed, the printed output values would change. We did notice that there was a lag in the shown output values when the button was pushed, but this issue can be solved by making the delay in the code shorter. 
 
 ### Modified Digital Read Serial With LED
+The modified digital read serial with LED code was identical to the code int he section above, with the exception of the implementation of the LED light. In this code, we just adjusted the aforementioned code and made the LED light an output and kept the button as the input. We coded the LED light to turn on when the button was "high" or pushed once, then when pushed twice or put into the "low" setting the LED light turned off. 
 
 ### Analog In Out Serial
-
-
-How did you test the system to get your results
-
-
+The purpose of the Analog In Out Serial Code was to convert the data from the potentiometer into a range that our LED light could read. So that when the knob on the potentiometer was turned, the LED light would dim and brighten according to the output value read by the circuit. Other than the physical change in the LED, this data is also represented in the output as a steady data stream.
 
 
 # Test Results
 What are your results?
+*Each code worked accordingly with minor setbacks. We even had a bit of fun with the switch turningt he LED light on and off, as one of our wires was connected to a power source, and by using our hands (or Dr. Dvorak's head) we could turn the LED light on and off without touching the button. 
 For the modified digital read series:
-Is the LED only on when the button is held or does each button press toggle the LED between on and off? The LED is on while the button is held, else it is off. 
+Is the LED only on when the button is held or does each button press toggle the LED between on and off? 
+*The LED  light turned on when the button was pushed once and turned off again if pushed a second time. We did notice a lag in the change from on to off in the output data, but the code was still successful. 
 
 # Discussion
 Description of each program's operation and main sections of code:
