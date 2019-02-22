@@ -167,14 +167,9 @@ What are your results?
 # Discussion
 1. Blink: This program has a LED turn on for one second and then turn off for another second. There are two major parts to the code: the initialization and the loop function. The initialization creates pin connected to the LED as the output and the loop function controls when the LED turns on, waits for a second, turns off, and then waits a second. 
 
-2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. There are two major parts to this code as well: the initialization and the loop function. The initialization sets up the serial communtication at 9600 bits of data per second. The loop function first reads the input value from the pin and then prints the value (values from 0 to 1023). 
+2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. There are two major parts to this code as well: the initialization and the loop function. The initialization sets up the serial communication at 9600 bits of data per second. The loop function first reads the input value from the pin and then prints the value (values from 0 to 1023). 
 
-3. Modified Analog Read Serial:  Describe how these modifications worked. 
-
--Scaling function: divide by 1024.0 and multiply by 5. (Needed to change so we have decimals instead of integers). Declare a variable as a 'Float' instead of 'int'
-
--Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
-
+3. Modified Analog Read Serial: We had to move the potentiometer, changing the program to now read both pins A0 and A1. Because of this, we needed to add a second input value to be read and results displayed in the loop function. We also had to change the input variables that were read by the code to 'Float' variables so they could be read as decimals instead of integers. Finally, we had to scale the function by dividing the input value read by 1024 and multiplying by 5. 
 
 4. Digital Read Serial: This program monitors the state of a switch by using the serial port on the Aurdino and communication between the Arduino and the computer. This code has three main parts to it: initial pin, set up, and the loop function. The initial pin states which pin is connected to the switch. The set up initializes the serial communication at 9600 bites of data per second and makes the pushbutton as an input. Finally, the loop function reads the input pin, and prints the state of the pin as a value on the computer, 0 when the button is unpressed and 1 when the button is pressed. 
 
