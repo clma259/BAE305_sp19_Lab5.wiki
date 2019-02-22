@@ -165,23 +165,22 @@ How did you test the system to get your results
 What are your results?
 
 # Discussion
-1. Blink: What does this program do? What are the major sections of the computer program and what does each section do?
-- Turns LED on for one second and turns it off for one second. (220 ohm resistor)
-- Major sections: https://www.arduino.cc/en/Tutorial/Blink
+1. Blink: This program has a LED turn on for one second and then turn off for another second. What are the major sections of the computer program and what does each section do?
 
-2. Analog Read Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
--10k ohm potentiometer
+2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. 
+Provide a short description of each example program’s operation.
+
 -values from 0 to 1023
 
-3. Modified Analog Read Serial:  Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
-to display volts on the serial output instead of A/D counts.
+3. Modified Analog Read Serial:  Describe how these modifications worked. 
+
 -Scaling function: divide by 1024.0 and multiply by 5. (Needed to change so we have decimals instead of integers). Declare a variable as a 'Float' instead of 'int'
 
-Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
+-Change the program to read A1 instead of A0 and move the potentiometer. Then change the program to read both A1 and A0 (get 2 pots for this step).
 
 
-4. Digital Read Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
-Set up the switch circuit as described in the program. Demonstrate the program operating correctly. 
+4. Digital Read Serial: This program monitors the state of a switch by using the serial port on the Aurdino and communication between the Arduino and the computer. 
+Provide a short description of each example program’s operation.
 -10k ohm resistor
 -2 pin switch
 -changes to 1 when button pressed and back to 0 when unpressed.
@@ -189,9 +188,10 @@ Set up the switch circuit as described in the program. Demonstrate the program o
 5. Modified Digital Read Serial:  Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
 to control an LED. You can decide on the logic used. Is the LED only on when the button is held or does each button press toggle the LED between on and off.
 -220 ohm and 10k ohm resistor
--LED is on while button is held, else it is off. 
+-LED is on while the button is held, else it is off. 
 
-6. Analog In Out Serial: Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does. Provide a short description of each example program’s operation.
+6. Analog In Out Serial: This program reads an analog input pin, maps the results, and then uses that result to dim or brighten an LED.
+Provide a short description of each example program’s operation.
 Demonstrate this program’s operation.
 -10k ohm potentiometer
 -220 ohm resistor
