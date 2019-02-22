@@ -163,6 +163,8 @@ How did you test the system to get your results
 
 # Test Results
 What are your results?
+For the modified digital read series:
+Is the LED only on when the button is held or does each button press toggle the LED between on and off? The LED is on while the button is held, else it is off. 
 
 # Discussion
 1. Blink: This program has a LED turn on for one second and then turn off for another second. There are two major parts to the code: the initialization and the loop function. The initialization creates pin connected to the LED as the output and the loop function controls when the LED turns on, waits for a second, turns off, and then waits a second. 
@@ -173,9 +175,6 @@ What are your results?
 
 4. Digital Read Serial: This program monitors the state of a switch by using the serial port on the Aurdino and communication between the Arduino and the computer. This code has three main parts to it: initial pin, set up, and the loop function. The initial pin states which pin is connected to the switch. The set up initializes the serial communication at 9600 bites of data per second and makes the pushbutton as an input. Finally, the loop function reads the input pin, and prints the state of the pin as a value on the computer, 0 when the button is unpressed and 1 when the button is pressed. 
 
-5. Modified Digital Read Serial:  Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
-to control an LED. You can decide on the logic used. Is the LED only on when the button is held or does each button press toggle the LED between on and off.
--220 ohm and 10k ohm resistor
--LED is on while the button is held, else it is off. 
+5. Modified Digital Read Serial: To modify this code, we first had to initialize two pins instead of just one, the pin connected to the pushbutton as well as the pin connected to the LED. Additionally, we had to add an input value to read if the button was currently pushed or not. Next, we changed the setup to read the pin with the pushbutton as the input and the pin connected to the LED as the output. Finally, we added an additional if and else statement in the loop function after the state of the pushbutton is read to turn the LED on if the button was pushed and turn it off when the button is not pushed.
 
 6. Analog In Out Serial: This program reads an analog input pin, maps the results, and then uses that result to dim or brighten an LED. This code has four main parts: initial conditions, set up, loop function, and printing results. The initial conditions state which pins the potentiometer and the LED are attached to. It also states the initial values read from the potentiometer and output to the dim or brighten the LED. The set up initializes the serial communication at 9600 bites of data per second. The loop function first reads the input from the pin connected to the potentiometer. Next, it converts the value given by the potentiometer (0 to 1023) to the range to control the LED (0 to 225). The new converted value is then read and outputs by either turning on or off the LED. Finally, the print results section displays the values read by the potentiometer and the converted value to control the LED.
