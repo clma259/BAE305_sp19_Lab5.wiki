@@ -165,12 +165,9 @@ How did you test the system to get your results
 What are your results?
 
 # Discussion
-1. Blink: This program has a LED turn on for one second and then turn off for another second. What are the major sections of the computer program and what does each section do?
+1. Blink: This program has a LED turn on for one second and then turn off for another second. There are two major parts to the code: the initialization and the loop function. The initialization creates pin connected to the LED as the output and the loop function controls when the LED turns on, waits for a second, turns off, and then waits a second. 
 
-2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. 
-Provide a short description of each example program’s operation.
-
--values from 0 to 1023
+2. Analog Read Serial: This program reads an analog input from the potentiometer. By passing voltage through the potentiometer, this program is able to measure the amount of resistance produced as an analog value. There are two major parts to this code as well: the initialization and the loop function. The initialization sets up the serial communtication at 9600 bits of data per second. The loop function first reads the input value from the pin and then prints the value (values from 0 to 1023). 
 
 3. Modified Analog Read Serial:  Describe how these modifications worked. 
 
