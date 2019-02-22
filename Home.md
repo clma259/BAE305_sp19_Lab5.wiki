@@ -3,8 +3,7 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The main purpose of this lab was to learn the basics of microcontrollers. We used an Arduino as the hardware for our microcontroller. We looked up code given on the Arduino website to get different components to work, as well as modifying the code to perform additional tasks. The first program we used turned a LED light on and off, one of the most basic programs available by Arduino. The second program read an amount of voltage going through a potentiometer and calculated the resistance. We then modified this program to display the voltage, to read a different pin connected to the potentiometer, and then read two pins connected to the potentiometer. The third program we used read a pushbutton and displayed either a 0 or a 1 to show if the button was pushed or not. We then modified this code to not only read the pushbutton but then to also control a LED. The last program we used to read an input from a potentiometer, converted the value to another value readable by an led, and to then either dim or brighten the LED.
 
 # Materials
 * Wires
