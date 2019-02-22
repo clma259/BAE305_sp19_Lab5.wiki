@@ -167,7 +167,10 @@ What are your results?
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
-# Directly from the Lab
+### Directly from the Lab
+Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does.Provide a short description of each example program’s operation. Include a schematic for any circuits built for the example programs.
+Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.
+
 
 II.	Open the blink program (Basics->Blink) and download it to the Arduino. What does this program do? What are the major sections of the computer program and what does each section do? More information on this program is available at http://arduino.cc/en/Tutorial/Blink. 
 - Turns LED on for one second and turns it off for one second. (220 ohm resistor)
